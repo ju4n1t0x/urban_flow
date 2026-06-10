@@ -1,22 +1,19 @@
 
-  # Sprint 2
+    Desarrollar el sprint 3
 
-  **Desarrollar el sprint 2**
+      El sistema ha crecido en volumen de datos y complejidad, por lo que ya no es viable trabajar únicamente con archivos CSV.
 
-  #### Introducción y contexto del nuevo problema
+      En este Sprint se profesionaliza la solución incorporando:
 
-  Los radares urbanos generan registros administrativos de multas de forma automática y las cámaras asociadas registran la evidencia visual que acompaña y valida de forma visual la infracción. Sin embargo se plantean los siguientes puntos a tener en consideración:
+      Persistencia en base de datos relacional.
 
-  - No todas las multas tienen una imagen asociada.
+      Uso de ORM mediante SQLAlchemy.
 
-  - No todas las imágenes corresponden a una infracción.
+      Control de versiones de datos.
 
-  - Puede haber errores de detección.
+      Preparación para búsquedas avanzadas.
 
-  El objetivo actual es desarrollar un sistema que determine ¿Qué multas tienen evidencia visual válida?
+      Para ello es necesario migrar la información procesada a una base de datos estructurada.
 
-  Para esto vamos a necesitar los siguientes dataset:
-
-  - Dataset procesado en el sprint 1.
-
-  - [Dataset de imágenes](https://github.com/HAD141/datasets/raw/refs/heads/main/TrabajosPracticos/urban_flow/urban_flow_plates.zip) https://github.com/HAD141/datasets/raw/refs/heads/main/TrabajosPracticos/urban_flow/urban_flow_plates.zip
+  - [Dataset de imágenes](https://github.com/HAD141/datasets/raw/refs/heads/main/TrabajosPracticos/urban_flow/urban_flow_plates.zip)
+  https://github.com/HAD141/datasets/raw/refs/heads/main/TrabajosPracticos/urban_flow/urban_flow_plates.zip
