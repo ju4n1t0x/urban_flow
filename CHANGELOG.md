@@ -8,3 +8,11 @@
          - Creamos y poblamos la DB 
     
     
+    Dia 2:
+         - Realizamos las querys planteadas en el ejercicio 8 
+         - Creamos la base de datos vectorial, insertamos los vectores a partir 
+         para optimizar el procesamiento. 
+         - Realizamos al consulta a la db vectorial utilizando la funcion planteada
+         - Redactamos una conclusion del ejercicio
+
+    
